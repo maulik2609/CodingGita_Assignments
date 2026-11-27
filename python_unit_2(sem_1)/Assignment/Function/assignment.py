@@ -137,11 +137,6 @@ result_2 = calculate_sum_2(10, 20)
 print("Result from first function:", result_1)
 print("Result from second function:", result_2)
 
-# First function does not return a value.
-# The first variable contains None because print() only displays the value.
-# The second function returns a value using return.
-
-
 # Additional Test Cases
 result_1 = calculate_sum_1(5, 7)
 result_2 = calculate_sum_2(5, 7)
