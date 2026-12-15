@@ -30,4 +30,5 @@ decrease.addEventListener("click" , function(){
 reset.addEventListener("click" , function(){
     count = 0
     head.innerHTML = 0
+    head.style.color = "green"
 })
