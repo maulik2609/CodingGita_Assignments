@@ -1,30 +1,28 @@
-
 let task = document.getElementById("task")
 let add = document.getElementById("add")
 let list = document.getElementById("list")
 
 add.addEventListener("click", function() {
 
-    let value = task.value
+    let li = document.createElement("li")
+    li.innerHTML = task.value
 
-    if(value != "") {
+    let del = document.createElement("button")
+    del.innerHTML = "Delete"
 
-        let li = document.createElement("li")
+    li.appendChild(del)
 
-        li.innerHTML = value + " <button class='del'>Delete</button>"
+    del.addEventListener("click", function() {
+        li.remove()
+    })
 
-        list.innerHTML += li.outerHTML
+    list.appendChild(li)
 
-        task.value = ""
-
-    }
+    task.value = ""
 
 })
 
-list.addEventListener("click", function(event) {
-
-    if(event.target.className == "del") {
-        event.target.parentElement.remove()
-    }
-
+let submit = document.getElementById("sub")
+submit.addEventListener("submit" , function(e){
+    e.preventDefault()
 })
